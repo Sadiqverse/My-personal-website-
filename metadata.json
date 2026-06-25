@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio Website",
+  "description": "An interactive static personal portfolio builder that lets you customize your bio, skills, portfolio projects, and blog, preview them in mobile and desktop frames, and download a single, fully responsive, self-contained HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
